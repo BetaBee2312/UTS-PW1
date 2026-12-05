@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Jakarta';
+}
+
+@font-face {
+    font-family: 'Jakarta';
+    src: url('font/PlusJakartaSans.ttf') format('truetype');
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #EBF4F6;
+}
+
+.navbar {
+    width: 100%;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #09637E;
+    display: flex;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.navbar li:first-child {
+    margin-right: auto;
+}
+
+.navbar li {
+    float: right;
+    display: flex;
+    align-items: stretch;
+}
+
+.navbar li a {
+    display: flex;
+    color: #EBF4F6;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.navbar li a:hover {
+    background-color: #7AB2B2;
+}
+
+.navbar li p {
+    padding-left: 10px;
+    color :#EBF4F6;
+}
+
+.navbar .active a {
+    background-color: #088395;
+}
+
+.profile {
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.profile .fotoprofil {
+    border-radius: 50%;
+    width: 150px;
+}
+
+.kolom {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    text-align: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.kolom .box {
+    background-color: #09637E;
+    color: #EBF4F6;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 300px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.kolom a {
+    color: #EBF4F6;
+    text-decoration: none;
+}
+
+.profile-box {
+    margin-top: 70px;
+    display: flex;
+    padding-left: 20px;
+}
+
+.profile-box .fotoprofilbox {
+    width: 150px;
+    height: 150px;
+}
+
+.profile-info {
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.deskripsi {
+    margin-top: 10px;
+    padding-left: 20px;
+    color: #0c0c0c;
+}
+
+.motto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: stretch;
+    justify-content: center;
+    text-align: center;
+    margin-top: 70px;
+    gap: 20px;
+}
+
+.motto .box {
+    background-color: #09637E;
+    color: #EBF4F6;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 300px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media screen and (max-width: 768px) {
+    .profile-box .fotoprofilbox {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profile-info {
+        padding-left: 20px;
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+    }
+
+    .motto {
+        display: grid;
+        width: calc(100% - 30px);
+        max-width: 350px;
+        grid-template-columns: 1fr;
+        margin : 20px auto;
+        gap: 10px;
+        margin-top: 70px;
+    }
+
+    .motto .box {
+        width: 100%;
+        max-width: none;
+        min-height: 180px;
+        margin: 0;
+    }
+
+    .kolom {
+        display: grid;
+        width: calc(100% - 30px);
+        max-width: 350px;
+        grid-template-columns: 1fr;
+        margin : 20px auto;
+        gap: 10px;
+    }
+
+    .kolom .box {
+        width: 100%;
+        max-width: none;
+        min-height: 180px;
+        margin: 0;
+    }
+}
