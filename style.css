@@ -8,7 +8,8 @@
     src: url('font/PlusJakartaSans.ttf') format('truetype');
 }
 
-html, body {
+html,
+body {
     margin: 0;
     padding: 0;
     width: 100%;
@@ -58,7 +59,7 @@ html, body {
 
 .navbar li p {
     padding-left: 10px;
-    color :#EBF4F6;
+    color: #EBF4F6;
 }
 
 .navbar .active a {
@@ -148,7 +149,8 @@ html, body {
     align-items: center;
 }
 
-.biodata, .deskripsi{
+.biodata,
+.deskripsi {
     background-color: #ffffff;
     margin: 30px auto;
     padding: 25px;
@@ -158,31 +160,82 @@ html, body {
     box-sizing: border-box;
 }
 
-.biodata h2, .deskripsi h2 {
+.biodata h2,
+.deskripsi h2 {
     color: #09637E;
     margin-bottom: 20px;
 }
 
-.biodata table, .deskripsi table {
+.biodata table,
+.deskripsi table {
     width: 100%;
     border-collapse: collapse;
 }
 
-.biodata td, .deskripsi td {
+.biodata td,
+.deskripsi td {
     padding: 12px 15px;
     border-bottom: 1px solid #e5e7eb;
 }
 
-.biodata td:first-child, .deskripsi td:first-child {
+.biodata td:first-child,
+.deskripsi td:first-child {
     width: 35%;
     font-weight: bold;
     color: #09637E;
 }
 
-.biodata tr:last-child td, .deskripsi tr:last-child td {
+.biodata tr:last-child td,
+.deskripsi tr:last-child td {
     border-bottom: none;
 }
 
+.skills {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.skills h2 {
+    color: #09637E;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background-color: #EBF4F6;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+.skill-item:hover {
+    background-color: #d6e9ed;
+    transform: translateY(-3px);
+}
+
+.skill-item i {
+    font-size: 25px;
+}
+
+.skill-item span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #09637E;
+}
 
 @media screen and (max-width: 768px) {
     .profile-box .fotoprofilbox {
@@ -202,7 +255,7 @@ html, body {
         width: calc(100% - 30px);
         max-width: 350px;
         grid-template-columns: 1fr;
-        margin : 20px auto;
+        margin: 20px auto;
         gap: 10px;
         margin-top: 70px;
     }
@@ -219,7 +272,7 @@ html, body {
         width: calc(100% - 30px);
         max-width: 350px;
         grid-template-columns: 1fr;
-        margin : 20px auto;
+        margin: 20px auto;
         gap: 10px;
     }
 
@@ -229,17 +282,42 @@ html, body {
         min-height: 180px;
         margin: 0;
     }
-    .biodata, .deskripsi {
+
+    .biodata,
+    .deskripsi {
         width: 90%;
         padding: 18px;
     }
 
-    .biodata td, .deskripsi td {
+    .biodata td,
+    .deskripsi td {
         padding: 10px 8px;
         font-size: 14px;
     }
 
-    .biodata td:first-child, .deskripsi td:first-child {
+    .biodata td:first-child,
+    .deskripsi td:first-child {
         width: 40%;
+    }
+
+    .skills {
+        width: 90%;
+        padding: 18px;
+    }
+
+    .skills-list {
+        gap: 8px;
+    }
+
+    .skill-item {
+        padding: 8px 10px;
+    }
+
+    .skill-item i {
+        font-size: 22px;
+    }
+
+    .skill-item span {
+        font-size: 12px;
     }
 }
