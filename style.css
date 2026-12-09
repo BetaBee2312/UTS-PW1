@@ -148,7 +148,7 @@ html, body {
     align-items: center;
 }
 
-.biodata .deskripsi{
+.biodata, .deskripsi{
     background-color: #ffffff;
     margin: 30px auto;
     padding: 25px;
@@ -158,28 +158,28 @@ html, body {
     box-sizing: border-box;
 }
 
-.biodata .deskripsi h2 {
+.biodata h2, .deskripsi h2 {
     color: #09637E;
     margin-bottom: 20px;
 }
 
-.biodata .deskripsi table {
+.biodata table, .deskripsi table {
     width: 100%;
     border-collapse: collapse;
 }
 
-.biodata .deskripsi td {
+.biodata td, .deskripsi td {
     padding: 12px 15px;
     border-bottom: 1px solid #e5e7eb;
 }
 
-.biodata .deskripsi td:first-child {
+.biodata td:first-child, .deskripsi td:first-child {
     width: 35%;
     font-weight: bold;
     color: #09637E;
 }
 
-.biodata .deskripsi tr:last-child td {
+.biodata tr:last-child td, .deskripsi tr:last-child td {
     border-bottom: none;
 }
 
@@ -229,17 +229,17 @@ html, body {
         min-height: 180px;
         margin: 0;
     }
-    .biodata .deskripsi {
+    .biodata, .deskripsi {
         width: 90%;
         padding: 18px;
     }
 
-    .biodata .deskripsi td {
+    .biodata td, .deskripsi td {
         padding: 10px 8px;
         font-size: 14px;
     }
 
-    .biodata .deskripsi td:first-child {
+    .biodata td:first-child, .deskripsi td:first-child {
         width: 40%;
     }
 }
